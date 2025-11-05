@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UEY LTD - IT Software Solutions</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: url('Backround Image for entire page.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #333;
+        }
+        .container {
+            width: 100%;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        header {
+            background: rgba(0, 51, 102, 0.8);
+            color: #ffffff;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo img {
+            width: 60px;
+            height: auto;
+            margin-right: 10px;
+        }
+        .logo h1 {
+            font-size: 22px;
+            margin: 0;
+        }
+        nav {
+            display: flex;
+        }
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .showcase {
+            text-align: center;
+            padding: 50px;
+            background: rgba(77, 121, 255, 0.8);
+            color: #ffffff;
+            font-weight: bold;
+        }
+        .content {
+            padding: 30px;
+            background: rgba(204, 224, 255, 0.9);
+            color: #003366;
+            border-radius: 8px;
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            margin: 20px auto;
+            width: 80%;
+        }
+        .content ul {
+            list-style: none;
+            padding: 0;
+        }
+        .content ul li {
+            background: rgba(0, 89, 179, 0.9);
+            color: #ffffff;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+        }
+        .contact {
+            background: rgba(0, 51, 102, 0.8);
+            color: #ffffff;
+            text-align: center;
+            padding: 30px;
+            font-size: 18px;
+        }
+        .contact a {
+            color: #ffff66;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: rgba(0, 33, 71, 0.8);
+            color: #ffffff;
+            font-size: 14px;
+        }
+		.ticker-container {
+    position: absolute;
+    top: 8%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    text-align: center;
+    pointer-events: none;
+}
+.ticker {
+    display: inline-block;
+
+    color: #ffffff;
+    padding: 5px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    width: auto;
+    box-sizing: border-box;
+}
+.ticker span {
+    display: inline-block;
+    padding-left: 0;
+    animation: ticker-animation 15s linear infinite;
+    white-space: nowrap;
+    width: max-content;
+}
+@keyframes ticker-animation {
+    0% { transform: translateX(100%); }
+    50% { transform: translateX(0%); }  /* Keeps text moving smoothly */
+    100% { transform: translateX(-100%); }
+}
+/* For mobile devices, move ticker to the middle */
+@media screen and (max-width: 768px) {
+    .ticker-container {
+        top: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="Logo.png" alt="UEY LTD Logo">
+            <h1>UEY LTD - IT Software Solutions</h1>
+        </div>
+		<div class="ticker-container">
+    <div class="ticker">
+        <span>Empowering Businesses with Cutting-Edge Technology | Transforming Ideas into Reality | Your Trusted IT Partner</span>
+    </div>
+</div>
+
+        <nav>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <section class="showcase">
+        <h2>Innovative IT Solutions for Your Business</h2>
+        <p>Empowering businesses with top-notch software and digital transformation strategies.</p>
+    </section>
+    <div class="container">
+        <section id="about" class="content">
+            <h2>About Us</h2>
+            <p>UEY LTD is a leading IT company specializing in cutting-edge software solutions, cloud computing, and AI-driven automation to drive business success.</p>
+        </section>
+        <section id="services" class="content">
+            <h2>Our Services</h2>
+            <ul>
+                <li>Custom Software Development</li>
+                <li>Cloud & DevOps Solutions</li>
+                <li>Enterprise IT Consulting</li>
+                <li>AI & Automation</li>
+            </ul>
+        </section>
+    </div>
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>📍 Address: 12 Colnbrook Court, Old Bath Road, SL3 ONN</p>
+        <p>📞 Phone: 07392 573528</p>
+        <p>✉ Email: <a href="mailto:ueylimiteduk@gmail.com">ueylimiteduk@gmail.com</a></p>
+        <p>🌐 Website: <a href="https://ueylimited.co.uk/" target="_blank">ueylimited.co.uk</a></p>
+    </section>
+    <footer>
+        <p>&copy; 2025 UEY LTD | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
